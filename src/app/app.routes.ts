@@ -1,3 +1,8 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import { PaginaInicio } from './paginas/inicio/pagina-inicio';
+
+export const routes: Routes = [
+  { path: '', component: PaginaInicio, pathMatch: 'full' },
+  { path: '**', redirectTo: '' },
+];
